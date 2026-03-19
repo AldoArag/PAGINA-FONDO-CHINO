@@ -4,10 +4,11 @@
   <div>
     <section class="about">
                 <h3>Sobre mí</h3>
-                <p>Tengo un gran interés en desarrollarme profesionalmente en entornos de infraestructura tecnológica.
-                 Me apasiona el despliegue de redes y la implementación de protocolos de seguridad, además de contar con la 
-                 capacidad técnica para dar soporte preventivo y correctivo a equipos de cómputo. Estoy listo para aportar soluciones eficientes 
-                 a los desafíos técnicos del día a día</p>
+                <p>Apasionado por la arquitectura tecnológica y la protección de datos en red. 
+                  Cuento con una sólida base técnica para implementar soluciones de infraestructura escalables
+                   y robustas. Soy experto en el diagnóstico y optimización de hardware,
+                    siempre enfocado en mitigar riesgos y resolver incidentes críticos de manera ágil para 
+                    maximizar la eficiencia de los recursos tecnológicos.</p>
             </section>
 
             <section class="skills">

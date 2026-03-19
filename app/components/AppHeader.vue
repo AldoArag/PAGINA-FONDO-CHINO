@@ -3,9 +3,9 @@
 <template>
   <div class="profile">
     <div class="avatar">
-      <img src="/profile/YO.jpg" alt="profile" />
+      <img src="/profile/YO.jpeg" alt="profile" />
     </div>
-    <h1 id="nombre">ERIK FABIAN MAGOS SALAS</h1>
+    <h1 id="nombre">Dorado Solano Aldo Aragon</h1>
   </div>
 </template>
 
